@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kombimod",
+  "version": "1.0.0",
+  "name": "Kombi Mod",
+  "environment": "client",
+  "entrypoints": { "client": ["de.kombimod.KombiMod"] },
+  "mixins": ["kombimod.mixins.json"],
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
